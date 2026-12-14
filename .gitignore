@@ -1,0 +1,9 @@
+secrets.h
+build/
+.vscode/
+.DS_Store
+Thumbs.db
+__pycache__/
+.venv/
+known_faces/*
+!known_faces/.gitkeep
