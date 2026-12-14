@@ -36,9 +36,9 @@ It waits 10 seconds before greeting the same person again. Change `TOLERANCE` in
 
 Ask people before you use their photo. Git ignores everything in `known_faces`, so photos stay on your computer.
 
-## Status
+## AI help
 
-I cleaned up the code for this repo. The Arduino sketch compiles, but the robot has not been tested on the real hardware since then.
+I wrote this project with help from AI.
 
 ## License
 
